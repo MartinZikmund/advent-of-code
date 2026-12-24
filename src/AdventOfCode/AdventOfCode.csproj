@@ -4,6 +4,8 @@
 
     <OutputType>Exe</OutputType>
     <UnoSingleProject>true</UnoSingleProject>
+    <!-- Lets CsWinRT generate the code that keeps lists bound in XAML working after trimming -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 
     <!-- Display name -->
     <ApplicationTitle>AdventOfCode</ApplicationTitle>
@@ -41,6 +43,8 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\AdventOfCode.Puzzles\AdventOfCode.Puzzles.csproj" />
+    <!-- The puzzles are found only through reflection, so the trimmer must keep them -->
+    <TrimmerRootAssembly Include="AdventOfCode.Puzzles" />
   </ItemGroup>
 
 </Project>
