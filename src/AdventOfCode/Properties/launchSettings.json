@@ -42,7 +42,7 @@
     },
     "AdventOfCode (Desktop WSL2)": {
       "commandName": "WSL2",
-      "commandLineArgs": "{ProjectDir}/bin/Debug/net9.0-desktop/AdventOfCode.dll",
+      "commandLineArgs": "{ProjectDir}/bin/Debug/net11.0-desktop/AdventOfCode.dll",
       "distributionName": "",
       "compatibleTargetFramework": "desktop"
     }
